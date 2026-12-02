@@ -2,11 +2,9 @@
 
 | ID | Document | File | Owner | Last Updated | Status |
 |---|---|---|---|---|---|
-| ORN-AGL-001 | Scrum Process & Team Working Agreement | 01_Scrum_Process_and_Team_Working_Agreement.docx | Scrum Master | 01-Dec-2026 | Approved |
-
-| ORN-AGL-002 | Sprint Planning & Estimation Guidelines | 02_Sprint_Planning_and_Estimation_Guidelines.docx | Project Manager / Scrum Master | 25-Nov-2026 | Approved |
-
-| ORN-AGL-003 | Definition of Ready (DoR) & Definition of Done (DoD) | 03_Definition_of_Ready_and_Definition_of_Done.docx | Product Owner / Technical Lead | 20-Nov-2026 | Approved |
+| ORN-AGL-001 | Scrum Process & Team Working Agreement | 01_Scrum_Process_and_Team_Working_Agreement.md | Scrum Master | 01-Dec-2026 | Approved |
+| ORN-AGL-002 | Sprint Planning & Estimation Guidelines | 02_Sprint_Planning_and_Estimation_Guidelines.md | Project Manager / Scrum Master | 25-Nov-2026 | Approved |
+| ORN-AGL-003 | Definition of Ready (DoR) & Definition of Done (DoD) | 03_Definition_of_Ready_and_Definition_of_Done.md | Product Owner / Technical Lead | 20-Nov-2026 | Approved |
 
 
 **Column meanings**
@@ -17,4 +15,4 @@
 - **Last Updated** – date of the current version.
 - **Status** – Approved, Under Review or Draft. Only Approved documents are current policy.
 
-**Referenced but not in the set:** ORN-REL-004 (release management process), ORN-QA-002 (Test Strategy).
+
