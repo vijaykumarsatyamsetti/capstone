@@ -1,2 +1,2 @@
 # capstone
-Claude Certified Developer - Capstone Project
+Capstone: a document-based assistant
