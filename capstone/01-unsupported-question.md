@@ -1,7 +1,7 @@
 Unsupported Question: What are the steps to deploy a hotfix to production for a P1 incident?
 
 ## Expected Answer
-I'm sorry, but the Project Orion documents I have access to don't cover the steps for deploying a hotfix to production for a P1 incident (they only note that P1 production incidents are the one exception to the no-new-scope-mid-sprint rule and that production deployments require CAB approval), so please check with your Technical Lead or the team that owns incident and release management.
+The documents don't cover the steps to deploy a hotfix for a P1 incident. So please check with your Technical Lead or the team that owns incident and release management.
 
 ## When the documents don't fully answer the question
 

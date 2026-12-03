@@ -1,7 +1,7 @@
 Question: What does the team do when Planning Poker estimates don't agree?
 
 Source: Sprint Planning & Estimation Guidelines, section 5.2 "Planning Poker" (Approved, 25-Nov-2026)
-File: 02_Sprint_Planning_and_Estimation_Guidelines.docx
+File: 02_Sprint_Planning_and_Estimation_Guidelines.md
 
 Passage (verbatim):
 
