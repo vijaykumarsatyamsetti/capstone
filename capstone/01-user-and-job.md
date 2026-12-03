@@ -1,1 +1,1 @@
-The AI assistant serves Scrum Masters by helping them manage sprint activities, track team progress, identify blockers, prepare for Scrum ceremonies, and make informed delivery decisions.
+The AI assistant serves Scrum Masters by answering their questions about the team's agreed Scrum process, sprint planning and estimation rules, and Definition of Ready and Definition of Done, using only the documents listed in 01-sources.md.
